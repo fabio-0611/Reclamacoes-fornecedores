@@ -1,9 +1,6 @@
 
-<p style="color: red" align="center" style: "background: linear-gradient(rgba(228, 28, 28, 0.9), rgba(96, 67, 67, 0.4))">
-  <img src="https://bit.ly/3Trcr8h"width="300px">
-</p>
-<hr>
-<h1>****</h1>
+
+ <h1>📊 Sistema de Gestão de Reclamações de Fornecedores - Power BI<br></h1>
 
 ## 📌 Visão Geral
 Este projeto consiste em um Dashboard desenvolvido no Power BI com o objetivo de monitorar, analisar e otimizar o processo de gestão de reclamações de fornecedores, apoiando a tomada de decisão estratégica na área de qualidade e suprimentos.
@@ -77,7 +74,10 @@ A solução permite acompanhar indicadores críticos, identificar padrões de re
 ---
 
 ## 👨‍💻 Desenvolvido por
-Fabio Rocha de Lima
+
+ 
+ [<img src="https://avatars.githubusercontent.com/u/63213686?s=400&u=e24b998ffba407947eece8ca64b3c1230047f515&v=4" width="145px"><br><sub align="center" ><b color="white">Fábio Rocha de Lima</b></sub>](https://github.com/fabio-0611) <br>
+
 Analista de Dados | Business Intelligence
 
 
